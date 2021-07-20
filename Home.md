@@ -1,6 +1,6 @@
 # cilium代码学习
-看代码前需要先了解下目录结构：codeoverview：https://docs.cilium.io/en/v1.10/contributing/development/codeoverview/  做下翻译：
-代码总览Code Overview
+看代码前需要先了解下目录结构。代码目录结构参考官方文档[codeoverview](https://docs.cilium.io/en/v1.10/contributing/development/codeoverview/)  做下翻译。
+## 代码总览Code Overview
 这一小节提供了Cilium & Hubble源码目录结构的总览。对于在哪里找到什么获得一个初始印象非常有用。
 > This section provides an overview of the Cilium & Hubble source code directory structure. It is useful to get an initial overview on where to find what.
 
